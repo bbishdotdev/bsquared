@@ -1,0 +1,22 @@
+data/bstack-catalog.json
+  s_c3b71504dbe57a::t_78aa9cc2e7aeac 2
+apps/web/src/app/bstack/page.tsx
+  s_c3b71504dbe57a::t_bbce8be1af3531 147,196
+  s_c3b71504dbe57a::t_44bb9c66feb9d2 40,144-146,148-149,199-202
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1a8bc327fed45f769d8515c5c1e2412a07c75880",
+  "prompts": {},
+  "sessions": {
+    "s_c3b71504dbe57a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25675-06d3-7de3-9640-288c4e68ac6b",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Brenden Bishop <btbishop93@gmail.com>"
+    }
+  }
+}
