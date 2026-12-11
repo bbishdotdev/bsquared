@@ -1,5 +1,5 @@
 {
-  "version": "3.6.0",
+  "version": "4.0.0",
   "counts": {
     "skills": 47,
     "principles": 23,
@@ -74,6 +74,15 @@
       "what": "Explain how to use bstack, choose a starting skill, or understand its setup, routing, workspace, and memory. Use when someone asks how bstack works or where to start.",
       "why": "Find a useful starting point without reading the whole package.",
       "loading": "Available from ordinary requests; you can also invoke it directly",
+      "related": []
+    },
+    {
+      "name": "bstack-setup",
+      "kind": "skill",
+      "area": "Setup and routing",
+      "what": "Set up BStack for a repository, update its shared configuration, or check this machine's readiness.",
+      "why": "Check or adjust the package and host bindings in this project.",
+      "loading": "Invoke directly; a selected workflow may read it when relevant",
       "related": []
     },
     {
@@ -319,15 +328,6 @@
       "related": [
         "resolve-pr"
       ]
-    },
-    {
-      "name": "setup-bstack",
-      "kind": "skill",
-      "area": "Setup and routing",
-      "what": "Configure or check bstack's local project bindings and selected agent tools.",
-      "why": "Check or adjust the package and host bindings in this project.",
-      "loading": "Invoke directly; a selected workflow may read it when relevant",
-      "related": []
     },
     {
       "name": "show-me-your-work",
@@ -861,22 +861,22 @@
       "name": "setup-pstack",
       "kind": "internal",
       "area": "Internal and aliases",
-      "what": "Compatibility name for setup-bstack.",
+      "what": "Compatibility name for bstack-setup.",
       "why": "Keep older references working without a second setup process.",
-      "loading": "Internal reference; use setup-bstack for setup",
+      "loading": "Internal reference; use bstack-setup for setup",
       "related": [
-        "setup-bstack"
+        "bstack-setup"
       ]
     },
     {
       "name": "setup-matt-pocock-skills",
       "kind": "internal",
       "area": "Internal and aliases",
-      "what": "Compatibility name for setup-bstack.",
+      "what": "Compatibility name for bstack-setup.",
       "why": "Keep older references working without a second setup process.",
-      "loading": "Internal reference; use setup-bstack for setup",
+      "loading": "Internal reference; use bstack-setup for setup",
       "related": [
-        "setup-bstack"
+        "bstack-setup"
       ]
     }
   ]
