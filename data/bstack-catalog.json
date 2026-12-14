@@ -1,7 +1,7 @@
 {
-  "version": "4.0.1",
+  "version": "4.1.0",
   "counts": {
-    "skills": 47,
+    "skills": 50,
     "principles": 23,
     "playbooks": 16,
     "internal": 3
@@ -35,6 +35,18 @@
       "related": [
         "reflect",
         "recall"
+      ]
+    },
+    {
+      "name": "benchmark-checklist",
+      "kind": "skill",
+      "area": "Engineering",
+      "what": "Check a benchmark before reporting a speedup, regression or performance tradeoff. Use directly or when measuring a Perf issue or Hillclimb.",
+      "why": "Catch speedups caused by skipped work, fast failures or mismatched settings.",
+      "loading": "Invoke directly; a selected workflow may read it when relevant",
+      "related": [
+        "perf-issue",
+        "hillclimb"
       ]
     },
     {
@@ -280,7 +292,7 @@
       "name": "recall",
       "kind": "skill",
       "area": "Engineering",
-      "what": "Reconstruct recent work on a named project or topic from scoped agent sessions and current project evidence. Use for catch-me-up and where-did-I-leave-off requests.",
+      "what": "Catch up on a chat, project or topic and identify decisions still waiting on the user. Use for catch-me-up and where-did-I-leave-off requests.",
       "why": "Recover relevant work from project-scoped agent sessions and check what still holds.",
       "loading": "Available from ordinary requests; you can also invoke it directly",
       "related": [
@@ -298,6 +310,17 @@
       "related": [
         "automate-me",
         "recall"
+      ]
+    },
+    {
+      "name": "reframe",
+      "kind": "skill",
+      "area": "Prompt writing",
+      "what": "Rewrite a rough description using the terms specialists use for the problem. Invoke reframe explicitly to get a prompt you can send.",
+      "why": "Find the words for a problem you can describe but can't yet name.",
+      "loading": "Invoke explicitly to rewrite the prompt without running it",
+      "related": [
+        "sharpen"
       ]
     },
     {
@@ -327,6 +350,17 @@
       "loading": "Available from ordinary requests; you can also invoke it directly",
       "related": [
         "resolve-pr"
+      ]
+    },
+    {
+      "name": "sharpen",
+      "kind": "skill",
+      "area": "Prompt writing",
+      "what": "Rewrite a prompt with a concrete method, primary evidence and a way to check the result. Invoke sharpen explicitly to improve the request before sending it.",
+      "why": "Make the result checkable without expanding the task.",
+      "loading": "Invoke explicitly to rewrite the prompt without running it",
+      "related": [
+        "reframe"
       ]
     },
     {
@@ -729,8 +763,8 @@
       "name": "eval",
       "kind": "playbook",
       "area": "Engineering playbooks",
-      "what": "Measure whether a prompt, skill, or workflow change improves agent behavior.",
-      "why": "Use before promoting a change based on model behavior.",
+      "what": "Compare behavior on the same tasks and models against an unchanged baseline.",
+      "why": "Check for unintended routing and contaminated runs before adopting a change.",
       "loading": "Selected by Poteto Mode for a matching task; no direct slash command",
       "related": []
     },
@@ -750,7 +784,9 @@
       "what": "Iterate on one measurable target with evidence after each attempt.",
       "why": "Use for sustained improvement of a metric.",
       "loading": "Selected by Poteto Mode for a matching task; no direct slash command",
-      "related": []
+      "related": [
+        "benchmark-checklist"
+      ]
     },
     {
       "name": "investigation",
@@ -788,7 +824,9 @@
       "what": "Trace measured slowness and verify a targeted improvement.",
       "why": "Use for a specific performance defect.",
       "loading": "Selected by Poteto Mode for a matching task; no direct slash command",
-      "related": []
+      "related": [
+        "benchmark-checklist"
+      ]
     },
     {
       "name": "prototype",
