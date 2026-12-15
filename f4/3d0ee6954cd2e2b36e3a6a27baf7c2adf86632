@@ -1,0 +1,19 @@
+apps/web/src/app/bstack/page.tsx
+  s_45ae739f01fae4::t_3e5c9d89ac6dc9 185
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f43d0ee6954cd2e2b36e3a6a27baf7c2adf86632",
+  "prompts": {},
+  "sessions": {
+    "s_45ae739f01fae4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a275ca-6454-7ab3-9d97-46d7cda90a3e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Brenden Bishop <btbishop93@gmail.com>"
+    }
+  }
+}
