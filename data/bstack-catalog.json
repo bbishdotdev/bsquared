@@ -1,5 +1,5 @@
 {
-  "version": "4.1.0",
+  "version": "4.2.0",
   "counts": {
     "skills": 50,
     "principles": 23,
@@ -227,7 +227,7 @@
       "kind": "skill",
       "area": "Engineering",
       "what": "Execute authorized work from a sufficient ticket or specification through bstack’s existing PStack engineering workflow.",
-      "why": "Start building from accepted scope without recreating the planning process.",
+      "why": "Decide what will prove the change works, then build from the accepted scope.",
       "loading": "Invoke directly; a selected workflow may read it when relevant",
       "related": [
         "poteto-mode",
@@ -249,7 +249,7 @@
       "kind": "skill",
       "area": "Engineering",
       "what": "Audit a project verification skill against source and live user behavior, then repair only proven drift. Use for an explicit verifier or feature-map maintenance pass.",
-      "why": "Reconcile the whole verifier when requested; routine feature work updates only the affected path.",
+      "why": "Find missing user paths and rank them by risk using recent changes, defects and review feedback.",
       "loading": "Invoke directly; a selected workflow may read it when relevant",
       "related": []
     },
@@ -304,8 +304,8 @@
       "name": "reflect",
       "kind": "skill",
       "area": "Engineering",
-      "what": "Review an agent session for recurring workflow lessons and propose focused improvements to existing skills or checks. Use when the user asks to reflect on how the work went.",
-      "why": "Find recurring workflow lessons without turning one mistake into a permanent rule.",
+      "what": "Reflect on an agent session and propose workflow improvements. Audit repository history for recurring mistakes only on /reflect repo or a clear request for that audit.",
+      "why": "Use /reflect repo to trace recurring mistakes through Git history without reading agent sessions.",
       "loading": "Available from ordinary requests; you can also invoke it directly",
       "related": [
         "automate-me",
@@ -764,7 +764,7 @@
       "kind": "playbook",
       "area": "Engineering playbooks",
       "what": "Compare behavior on the same tasks and models against an unchanged baseline.",
-      "why": "Check for unintended routing and contaminated runs before adopting a change.",
+      "why": "Test a proposed change or remove one instruction in a copy to see what breaks.",
       "loading": "Selected by Poteto Mode for a matching task; no direct slash command",
       "related": []
     },
