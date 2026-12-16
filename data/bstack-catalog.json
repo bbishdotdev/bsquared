@@ -1,5 +1,5 @@
 {
-  "version": "4.2.3",
+  "version": "4.2.4",
   "counts": {
     "skills": 50,
     "principles": 23,
@@ -257,8 +257,8 @@
       "name": "no-comments",
       "kind": "skill",
       "area": "Engineering",
-      "what": "Review scoped code comments and replace them with clearer code or an ADR candidate when they carry a fundamental decision. Use before review or when comments obscure the implementation.",
-      "why": "Make the code explain itself without a Cursor-only named agent.",
+      "what": "Remove redundant commentary while preserving documentation and tool directives. Use before review or when comments obscure the implementation.",
+      "why": "Keep useful documentation and remove comments that repeat the code.",
       "loading": "Invoke directly; a selected workflow may read it when relevant",
       "related": []
     },
@@ -476,7 +476,7 @@
       "name": "unslop",
       "kind": "skill",
       "area": "Continuity",
-      "what": "Cut AI tells from any writing and rewrite it in Brenden's voice. Spoken, blunt, slightly unpolished. Must always apply. Use for posts, emails, docs, replies, and turning raw notes into something he'd actually say.",
+      "what": "Edit prose for clarity and accuracy. Preserve the writer's meaning and voice, and match the audience and project conventions.",
       "why": "Keep the agent's prose plain, specific, and human.",
       "loading": "Always available for prose",
       "related": []
