@@ -1,7 +1,7 @@
 {
-  "version": "4.3.2",
+  "version": "4.4.0",
   "counts": {
-    "skills": 50,
+    "skills": 53,
     "principles": 23,
     "playbooks": 16,
     "internal": 3
@@ -14,7 +14,11 @@
       "what": "Sketch types, signatures, and module structure before code, then stay in the loop while implementation fills in. Use for /architect, 'architect this', 'design this', or non-trivial work where jumping to code would lock in the wrong shape.",
       "why": "Settle risky interfaces and ownership before code locks in the wrong shape.",
       "loading": "Invoke directly; a selected workflow may read it when relevant",
-      "related": []
+      "related": [
+        "design-principles",
+        "project-goals",
+        "arena"
+      ]
     },
     {
       "name": "arena",
@@ -23,7 +27,11 @@
       "what": "Spawn N parallel candidates at the same task, pick a base, graft the strongest parts of the losers into it. Use for /arena, 'arena this', 'throw it in the arena', or when one attempt at a non-trivial artifact would lock in the wrong shape.",
       "why": "Compare real alternatives when one attempt would be too easy to accept.",
       "loading": "Invoke directly; a selected workflow may read it when relevant",
-      "related": []
+      "related": [
+        "design-principles",
+        "project-goals",
+        "empirical-research"
+      ]
     },
     {
       "name": "automate-me",
@@ -46,7 +54,8 @@
       "loading": "Invoke directly; a selected workflow may read it when relevant",
       "related": [
         "perf-issue",
-        "hillclimb"
+        "hillclimb",
+        "empirical-research"
       ]
     },
     {
@@ -138,6 +147,20 @@
       "related": []
     },
     {
+      "name": "design-principles",
+      "kind": "skill",
+      "area": "Planning",
+      "what": "Define, apply or revise project principles that decide recurring product and engineering trade-offs.",
+      "why": "Record which trade-offs the team favors and when an exception makes sense.",
+      "loading": "Invoke directly; a selected workflow may read it when relevant",
+      "related": [
+        "project-goals",
+        "grilling",
+        "architect",
+        "empirical-research"
+      ]
+    },
+    {
       "name": "deslop",
       "kind": "skill",
       "area": "Engineering",
@@ -156,6 +179,21 @@
       "related": [
         "grill-with-docs",
         "to-spec"
+      ]
+    },
+    {
+      "name": "empirical-research",
+      "kind": "skill",
+      "area": "Engineering",
+      "what": "Test a proposal against project principles, goals and existing workflows with a bounded comparison and reproducible evidence.",
+      "why": "Test an idea against the current behavior and check what it improves or breaks.",
+      "loading": "Invoke directly; a selected workflow may read it when relevant",
+      "related": [
+        "research",
+        "design-principles",
+        "project-goals",
+        "benchmark-checklist",
+        "eval"
       ]
     },
     {
@@ -198,7 +236,11 @@
       "what": "Stress-test a plan or decision through dependency-ordered question rounds until the decision owner confirms shared understanding.",
       "why": "Reach a sound decision by following dependent questions in order.",
       "loading": "Invoke directly; a selected workflow may read it when relevant",
-      "related": []
+      "related": [
+        "design-principles",
+        "project-goals",
+        "wayfinder"
+      ]
     },
     {
       "name": "handoff",
@@ -276,6 +318,19 @@
       ]
     },
     {
+      "name": "project-goals",
+      "kind": "skill",
+      "area": "Planning",
+      "what": "Define or assess success for a project and its subsystems using measurable outcomes and checks for harmful tradeoffs.",
+      "why": "Connect subsystem targets to project outcomes and specify which measures must not regress.",
+      "loading": "Invoke directly; a selected workflow may read it when relevant",
+      "related": [
+        "design-principles",
+        "to-spec",
+        "empirical-research"
+      ]
+    },
+    {
       "name": "prototype",
       "kind": "skill",
       "area": "Engineering",
@@ -330,7 +385,10 @@
       "what": "Investigate a bounded question against primary sources and return a cited finding artifact for a planning or engineering decision.",
       "why": "Answer a bounded question from evidence before a decision depends on it.",
       "loading": "Invoke directly; a selected workflow may read it when relevant",
-      "related": []
+      "related": [
+        "empirical-research",
+        "prototype"
+      ]
     },
     {
       "name": "resolve-pr",
@@ -438,6 +496,7 @@
       "why": "Turn settled planning into a stable implementation reference.",
       "loading": "Invoke directly; a selected workflow may read it when relevant",
       "related": [
+        "project-goals",
         "to-tickets",
         "implement"
       ]
@@ -766,7 +825,9 @@
       "what": "Compare behavior on the same tasks and models against an unchanged baseline.",
       "why": "Test a proposed change or remove one instruction in a copy to see what breaks.",
       "loading": "Selected by Poteto Mode for a matching task; no direct slash command",
-      "related": []
+      "related": [
+        "empirical-research"
+      ]
     },
     {
       "name": "feature",
