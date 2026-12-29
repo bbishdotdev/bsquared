@@ -35,6 +35,12 @@ const journeys = [
     note: "Ask reframe to put a frustrated draft into the terms a specialist would use. Sharpen adds a method and a way to check the result. Ask for both to run them in that order. Even in auto mode, they only run on request and stop at the rewritten prompt.",
   },
   {
+    title: "Test a proposal against project goals",
+    start: "design-principles, project-goals, or empirical-research",
+    steps: ["Name the trade-off", "Define success", "Compare outcomes"],
+    note: "Suppose a retry recovers more interrupted edits but sometimes creates a duplicate. Use design-principles to decide whether that cost is acceptable. Use project-goals to define recovery and duplication limits. Ask empirical-research to replay the same edits with and without retries and report both counts.",
+  },
+  {
     title: "Shape a feature",
     start: "grill-me, wayfinder, or prototype",
     steps: ["Settle decisions", "Try variants if useful", "Spec or tickets if useful", "Handoff", "Implement"],
@@ -183,6 +189,9 @@ export default function BStackPage() {
             <h3 className="mb-3 mt-9 font-mono text-base font-semibold">The connections</h3>
             <p className="text-sm text-muted-foreground"><code>grill-me</code> loads the grilling method. <code>wayfinder</code> chooses grilling, research, or prototype for each question. <code>implement</code> and <code>poteto-mode</code> enter BStack&apos;s engineering router, which picks the relevant PStack playbook and principles. <code>to-spec</code>, <code>to-tickets</code>, implementation, and PR work remain separate jobs unless you ask for them.</p>
             <p className="mt-4 text-sm text-muted-foreground"><code>arena</code> creates competing proposals, prototypes, or implementations within the work you authorized, then combines the strongest parts. <code>interrogate</code> reviews existing work and returns findings without applying fixes. Before either starts, the agent explains the scope, participant count, any separate judge, and actual models or inherited-model policy. Several attempts use more model calls; using the same model twice does not provide independent model families. PR review and grilling settings do not choose these participants.</p>
+            <h3 className="mb-3 mt-9 font-mono text-base font-semibold">Reuse project decisions</h3>
+            <p className="text-sm text-muted-foreground">Keep principles and goals in your existing project docs or use <code>docs/design-principles.md</code> and <code>docs/project-goals.md</code>. Both are optional. Grilling, Architect, Arena and implementation reuse relevant accepted entries. PR reviews check the target branch, so a proposed edit cannot change the criteria for its own review.</p>
+            <p className="mt-4 text-sm text-muted-foreground">Use <code>research</code> for questions a source can answer. Use <code>empirical-research</code> to measure a baseline or compare a proposal with current behavior. A result can inform a decision. The decision owner still approves changes to <a href={`https://github.com/bbishdotdev/ai-tools/blob/v${catalog.version}/bstack/shared/references/project-direction.md`} className="text-foreground underline underline-offset-4">project principles and goals</a>.</p>
             <h3 className="mb-3 mt-9 font-mono text-base font-semibold">Check whether a change helped</h3>
             <p className="text-sm text-muted-foreground">Before making a meaningful change, your agent explains how to prove it works. It names the user action, the result that distinguishes success from failure, the evidence to save, and how to repeat the check.</p>
             <p className="mt-4 text-sm text-muted-foreground"><a href={`https://github.com/bbishdotdev/ai-tools/blob/v${catalog.version}/bstack/shared/skills/bstack-router/playbooks/eval.md`} className="text-foreground underline underline-offset-4">Eval</a> compares agent behavior before and after a proposed change. To test whether you can retire a rule, it pairs runs of the same task and model with and without the rule. Take the rule “Reload the profile after saving.” If skipping the reload saves a call but hides a lost edit, keep the rule. Eval checks for leaked answers and unwanted behavior on unrelated tasks. It asks a judge only about unresolved results and never removes a rule automatically.</p>
